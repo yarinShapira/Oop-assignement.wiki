@@ -1,1 +1,2 @@
-temp
+This class represents a simple "Monom" of shape a*x^b, where a is a real number and b is an integer (summed a none negative), 
+this class implements function and support simple operations as: construction, value at x, derivative, add ,multiply. 
