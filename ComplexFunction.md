@@ -4,7 +4,7 @@ f1 and f2 are simple or complex functions and both y and x are real numbers.
 ***
 **ComplexFunction class methods:**
 
-* f – calculate the value of the polynom at specific point
+* f – calculate the value of the complex function at specific point
 * equals – Compare two complex functions and return true if they are equals.
 note: When we check if one complex function equals another complex function (mult (x, x) == plus (x ^ 2,0)
 The answer will be false, meaning the functions are different. But we can see that they are equal.
