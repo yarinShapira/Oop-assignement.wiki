@@ -7,6 +7,7 @@
 
 
 ### Collections methods
+note: these methods are implements from LinkedList(Collection C) class in Java.
 
 * size - Returns the number of elements in this list.
 * isEmpty -Returns true if this list contains no elements.
@@ -20,3 +21,5 @@
 * removeAll - Remove all of the elements on the collections that are contained in the specified collection.
 * retainAll - Retains only the elements in the list that are contained in the specified collection.
 * clear - Removes all of the elemets from the list.
+
+note: You will not be able to find tests for these methods for the reason that they belong to LinkedList class in Java. 
