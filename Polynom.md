@@ -1,3 +1,7 @@
+### This class represents a list of Monoms, defined by the structure: a1 * x^b1+a2 * x^b2+…+an * x^bn. 
+
+***
+
 **Polynom class methods:**
 
 * Create an empty polynom.
